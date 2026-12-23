@@ -1,0 +1,43 @@
+{
+  "name": "Qualified lead handoff",
+  "purpose": "marketing",
+  "expected_people": 110,
+  "shown_people": 1480,
+  "linked_to_salesforce_campaign": false,
+  "way_back": "",
+  "launch_approved_by": "",
+  "campaigns": [
+    {
+      "name": "Guide download to sales",
+      "starts": "trigger",
+      "trigger": "Fills Out Form",
+      "filters": [
+        "Interest Score is at least 60",
+        "Last Name is not empty",
+        "Company is not empty"
+      ],
+      "runs": "once",
+      "flow": [
+        {
+          "action": "Change Data Value",
+          "target": "Lifecycle Stage",
+          "value": "Qualified"
+        },
+        {
+          "action": "Sync Person to SFDC",
+          "target": "Inbound queue"
+        },
+        {
+          "action": "Change Engagement Program Cadence",
+          "target": "Payroll nurture",
+          "value": "Paused"
+        },
+        {
+          "action": "Send Email",
+          "target": "Meet your advisor",
+          "operational": true
+        }
+      ]
+    }
+  ]
+}

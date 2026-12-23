@@ -1,0 +1,21 @@
+{
+  "name": "marketo-engage-toolkit",
+  "version": "1.0.0",
+  "description": "Plan, build, check and run Marketo Engage: setup, Salesforce sync, lifecycle, lead scoring, nurture, sales handoff, preflight checks, and ads tied to pipeline. Written for people new to Marketo. Facts checked December 2026. Plus a short setup skill, so you describe the business once.",
+  "author": {
+    "name": "Mwinyi Topping"
+  },
+  "license": "MIT",
+  "keywords": [
+    "marketo",
+    "marketo-engage",
+    "marketing-automation",
+    "marketing-operations",
+    "salesforce",
+    "lead-scoring",
+    "lead-nurturing",
+    "lifecycle",
+    "b2b",
+    "attribution"
+  ]
+}

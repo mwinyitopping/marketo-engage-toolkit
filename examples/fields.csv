@@ -1,0 +1,9 @@
+field,marketo_name,salesforce_name,object,owner,marketo_writes,salesforce_writes,reason,first_touch,blocked,needed_on_deal,maps_to_deal
+Original Source,Original Source,Original_Source__c,lead,Marketing,yes,no,Shows which ad started it,yes,no,yes,yes
+Google Click ID,GCLID,GCLID__c,lead,Marketing,yes,no,Sends results back to Google,no,no,yes,no
+Lifecycle Stage,Lifecycle Stage,Lifecycle_Stage__c,lead,Marketing,yes,yes,Runs the handoff,no,no,no,no
+Lead Status,Lead Status,Status,lead,Sales,no,yes,Tells us accepted or rejected,no,no,no,no
+Company Size,Company Size,Company_Size__c,lead,Marketing,yes,no,Fit score,no,no,no,no
+Company size (old),,Company_Size,lead,Marketing,no,yes,Fit score,no,no,no,no
+Fax Preference,,Fax_Pref__c,lead,,no,yes,,no,no,no,no
+Deal Stage,,StageName,opportunity,Sales,yes,yes,Revenue reports,no,no,no,no

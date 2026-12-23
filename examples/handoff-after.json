@@ -1,0 +1,82 @@
+{
+  "name": "Qualified lead handoff",
+  "purpose": "lifecycle",
+  "expected_people": 110,
+  "shown_people": 104,
+  "linked_to_salesforce_campaign": false,
+  "new_salesforce_records": 70,
+  "way_back": "Deactivate the campaigns, remove members from flow, restore stages from the export",
+  "launch_approved_by": "",
+  "campaigns": [
+    {
+      "name": "L4 Qualify by score",
+      "starts": "trigger",
+      "trigger": "Score is Changed",
+      "filters": [
+        "Interest Score is at least 60",
+        "Fit Score is at least 30",
+        "Lifecycle Stage is Engaged"
+      ],
+      "runs": "every time",
+      "flow": [
+        {
+          "action": "Change Data Value",
+          "target": "Lifecycle Stage",
+          "value": "Qualified"
+        }
+      ]
+    },
+    {
+      "name": "L5a Hand off new people and leads",
+      "starts": "trigger",
+      "trigger": "Data Value Changes: Lifecycle Stage to Qualified",
+      "filters": [
+        "SFDC Type is not Contact",
+        "Last Name is not empty",
+        "Company is not empty"
+      ],
+      "runs": "every time",
+      "flow": [
+        {
+          "action": "Sync Person to SFDC",
+          "target": "Inbound queue"
+        },
+        {
+          "action": "Send Alert",
+          "target": "Why this lead qualified"
+        }
+      ]
+    },
+    {
+      "name": "L5b Hand off contacts",
+      "starts": "trigger",
+      "trigger": "Data Value Changes: Lifecycle Stage to Qualified",
+      "filters": [
+        "SFDC Type is Contact"
+      ],
+      "runs": "every time",
+      "flow": [
+        {
+          "action": "Create Task",
+          "target": "Contact owner"
+        }
+      ]
+    },
+    {
+      "name": "L5c Pause nurture",
+      "starts": "trigger",
+      "trigger": "Data Value Changes: Lifecycle Stage to Qualified",
+      "filters": [
+        "Member of Engagement Program is Payroll nurture"
+      ],
+      "runs": "every time",
+      "flow": [
+        {
+          "action": "Change Engagement Program Cadence",
+          "target": "Payroll nurture",
+          "value": "Paused"
+        }
+      ]
+    }
+  ]
+}

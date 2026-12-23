@@ -1,0 +1,14 @@
+{
+  "name": "marketo-engage-toolkit",
+  "owner": {
+    "name": "Mwinyi Topping"
+  },
+  "description": "A playbook and Claude skill for running Marketo Engage.",
+  "plugins": [
+    {
+      "name": "marketo-engage-toolkit",
+      "source": "./",
+      "description": "Plan, build, check and run Marketo Engage: setup, Salesforce sync, lifecycle, lead scoring, nurture, sales handoff, preflight checks, and ads tied to pipeline. Written for people new to Marketo. Facts checked December 2026. Plus a short setup skill, so you describe the business once."
+    }
+  ]
+}
