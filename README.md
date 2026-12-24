@@ -150,7 +150,7 @@ Use record IDs, not names or emails. The scripts do not need them. In the app a 
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
@@ -223,7 +223,7 @@ Marketo is where the leads land. The ad side is in [google-ads-toolkit](https://
 
 Found a fact that is out of date? Open an issue with the link to the company's own page.
 
-Edit `playbook.md`, `templates/` or `shared/`, never the copies inside the skill. `skills/business-setup` and the line about `about-business.md` are the same in every toolkit, so change them everywhere or not at all. After an edit, run:
+Edit `playbook.md`, `templates/` or `shared/`, never the copies inside the skill. `skills/business-setup`, `shared/campaign-id.md` and the line about `about-business.md` are the same in every toolkit, so change them everywhere or not at all. After an edit, run:
 
 ```
 python3 sync-shared.py

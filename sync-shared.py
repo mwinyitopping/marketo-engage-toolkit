@@ -38,7 +38,7 @@ def packs():
         tail = "## Page dates\n\nChecked on 23 December 2026.\n\n" + "\n".join(
             f"- {dates[k][0]}: {dates[k][1] or 'no date shown'}" for k in used if k in dates)
         tail += "\n\n" + "\n".join(f"[{k}]: {links[k]}" for k in used)
-        result[name] = f"{head}\n\n{body}\n\n{tail}\n".replace("shared/form-tools.md", "form-tools.md")
+        result[name] = f"{head}\n\n{body}\n\n{tail}\n".replace("shared/form-tools.md", "form-tools.md").replace("shared/campaign-id.md", "campaign-id.md")
     return result
 
 
@@ -48,7 +48,7 @@ def main():
         (SKILL / folder).mkdir(parents=True)
     for name, text in packs().items():
         (SKILL / "references" / name).write_text(text, encoding="utf-8")
-    for path in [*sorted((ROOT / "templates").glob("*.md")), ROOT / "shared/form-tools.md", ROOT / "shared/evidence-and-risk.md"]:
+    for path in [*sorted((ROOT / "templates").glob("*.md")), ROOT / "shared/form-tools.md", ROOT / "shared/campaign-id.md", ROOT / "shared/evidence-and-risk.md"]:
         shutil.copyfile(path, SKILL / "references" / path.name)
     for name in SCRIPTS:
         shutil.copyfile(ROOT / "shared" / name, SKILL / "scripts" / name)

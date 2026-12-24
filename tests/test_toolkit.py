@@ -197,7 +197,7 @@ class Text(unittest.TestCase):
             self.assertEqual((SKILL / "references" / name).read_text(encoding="utf-8"), text, name)
         for name in sync.SCRIPTS:
             self.assertEqual((SKILL / "scripts" / name).read_bytes(), (SHARED / name).read_bytes(), name)
-        for path in [*(ROOT / "templates").glob("*.md"), SHARED / "form-tools.md", SHARED / "evidence-and-risk.md"]:
+        for path in [*(ROOT / "templates").glob("*.md"), SHARED / "form-tools.md", SHARED / "campaign-id.md", SHARED / "evidence-and-risk.md"]:
             self.assertEqual((SKILL / "references" / path.name).read_bytes(), path.read_bytes(), path.name)
         done = subprocess.run([sys.executable, "-B", str(ROOT / "build-zips.py"), "--check"], capture_output=True, text=True)
         self.assertEqual(done.returncode, 0, done.stderr)

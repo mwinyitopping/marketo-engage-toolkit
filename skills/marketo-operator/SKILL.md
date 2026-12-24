@@ -31,6 +31,7 @@ Say which mode you are in when it is not obvious. Move to a mode that can change
 | `references/nurture-and-programs.md` | Streams, and recipes for webinar, download, newsletter, win back |
 | `references/ads-to-revenue.md` | Source and click ID from form to deal, results back to ad platforms |
 | `references/form-tools.md` | Form and click ID steps for each platform |
+| `references/campaign-id.md` | One ID per campaign idea in the ad, link, form and CRM |
 | `references/launch-and-run.md` | Preflight, launch, stopping, weekly and monthly review |
 | `references/working-with-ai.md` | What a connected assistant may do, and which tool does what |
 
