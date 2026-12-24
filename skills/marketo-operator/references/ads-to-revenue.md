@@ -29,6 +29,8 @@ Judged on cost per lead, they would cut the campaign that brings twice the deals
 2. **Map.** The Salesforce admin maps lead fields to opportunity fields, so the values survive conversion.
 3. **Prove it.** Click a real tagged link, look at two other pages, fill in the form, and follow the values to a test opportunity.
 
+**One idea in several channels?** Give it an ID such as `idea014` and use it as the campaign value in every link. Original campaign then holds the first idea and Latest campaign the newest one, with the rules in the table. The [campaign ID guide](campaign-id.md) has the steps for ads, links, forms and the CRM **[House]**.
+
 ### Each platform
 
 | Platform | Lead comes in | Outcome goes back |
