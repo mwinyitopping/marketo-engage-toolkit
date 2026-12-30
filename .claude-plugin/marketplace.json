@@ -3,7 +3,7 @@
   "owner": {
     "name": "Mwinyi Topping"
   },
-  "description": "A playbook and Claude skill for running Marketo Engage.",
+  "description": "A playbook and a skill for running Marketo Engage.",
   "plugins": [
     {
       "name": "marketo-engage-toolkit",

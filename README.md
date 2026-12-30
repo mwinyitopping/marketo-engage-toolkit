@@ -1,4 +1,4 @@
-![Marketo Engage Toolkit: a playbook and a Claude skill for running Marketo from first login to revenue](assets/banner.png)
+![Marketo Engage Toolkit: a playbook and a skill for running Marketo from first login to revenue](assets/banner.png)
 
 <p align="center">
   <a href="playbook.md">Playbook</a> ·
@@ -15,7 +15,7 @@ For the marketer who runs growth and has just been handed Marketo. It takes you 
 There are two ways in, with the same content:
 
 - **[The playbook](playbook.md).** Read it and do the work by hand. No AI needed.
-- **The Claude skill.** Ask in plain words. It writes the exact campaign to build, and checks it before you switch it on.
+- **The skill.** Ask in plain words, in Claude, Codex, Copilot or Gemini. It writes the exact campaign to build, and checks it before you switch it on.
 
 What makes it useful:
 
@@ -47,6 +47,8 @@ You also get three templates to fill in: [instance profile](templates/instance-p
 ## How to use this
 
 You do not write code, and you do not need to learn commands. You install it once, then ask questions in plain words.
+
+Pick your app: [Claude](#in-the-claude-app-web-or-desktop), [Claude Code](#in-claude-code), or [Codex, Copilot and Gemini](#in-codex-microsoft-copilot-or-gemini).
 
 ### In the Claude app (web or desktop)
 
@@ -134,7 +136,7 @@ These ZIPs hold the same skills as the ones for Claude, packed the way Copilot a
 
 The skill comes with four small checkers, written in Python. AI models can miss a step or slip on arithmetic. With a script, the same file gives the same answer every time, and anyone can check how it was worked out.
 
-Claude runs them for you. They work only on the files you give them, need nothing else installed, and never go online.
+Your AI app runs them for you. They work only on the files you give them, need nothing else installed, and never go online.
 
 ### What to bring
 
@@ -150,12 +152,12 @@ Use record IDs, not names or emails. The scripts do not need them. In the app a 
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+Ask: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
 
-What you say in the chat wins over the file, and Claude points out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
+What you say in the chat wins over the file, and the skills point out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
 
 ### Can Claude connect to Marketo directly?
 
